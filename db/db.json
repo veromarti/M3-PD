@@ -1,0 +1,224 @@
+{
+  "users": [
+    {
+      "id": "f82c",
+      "name": "admin",
+      "email": "admin@mail.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": "2f5a",
+      "name": "Leah Maria",
+      "email": "leah@mail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "f92c",
+      "name": "Vero Martinez",
+      "email": "vero@mail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "f82c",
+      "name": "Koko Channel",
+      "email": "koko@mail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "yytF9gQ",
+      "name": "Miel de Maple",
+      "email": "miel@gmail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "0zj6TMt",
+      "name": "Morita Alzate",
+      "email": "morita@bonita.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "l7LjZyM",
+      "name": "Chile Martinez",
+      "email": "chilito@gmail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "9D3m-ZK",
+      "name": "Selva del Monte",
+      "email": "selva@gmail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "XLluCo7",
+      "name": "Zoze Bisonte",
+      "email": "zose@bisonte.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "weRVExt",
+      "name": "Vero Martinez",
+      "email": "vero@gmail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "89b9",
+      "name": "Mulan",
+      "email": "mulan@mail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "d103",
+      "name": "Mushu",
+      "email": "mushu@mail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "04f9",
+      "name": "Abis",
+      "email": "abis@gmail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "245d",
+      "name": "Cuco",
+      "email": "cuco@gmail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "4cc1",
+      "name": "Salem",
+      "email": "salem@mail.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "01d9",
+      "name": "Bizco",
+      "email": "bizco@mail.com",
+      "password": "123456",
+      "role": "user"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Advanced Calculus Finals Prep",
+      "description": "Study limits, derivatives and integrals",
+      "status": "in progress",
+      "priority": "low",
+      "dueDate": "2026-02-10",
+      "userId": "weRVExt",
+      "createdAt": "Feb 01, 2026, 21:41",
+      "category": "mathematics",
+      "id": "278b"
+    },
+    {
+      "title": "Physics Lab Report",
+      "description": "Quantum Mechanics experiment",
+      "status": "completed",
+      "priority": "medium",
+      "dueDate": "2026-02-08",
+      "userId": "weRVExt",
+      "createdAt": "Feb 01, 2026, 11:41",
+      "category": "physics",
+      "id": "6be1"
+    },
+    {
+      "title": "Database Systems Project",
+      "description": "Phase 1 – ER Diagram",
+      "status": "completed",
+      "priority": "low",
+      "dueDate": "2026-02-05",
+      "userId": "9D3m-ZK",
+      "createdAt": "Feb 02, 2026, 10:41",
+      "category": "computer science",
+      "id": "f6cf"
+    },
+    {
+      "title": "English Essay",
+      "description": "Industrial Revolution impact",
+      "status": "in progress",
+      "priority": "medium",
+      "dueDate": "2026-02-12",
+      "userId": "XLluCo7",
+      "createdAt": "Feb 01, 2026, 13:41",
+      "category": "literature",
+      "id": "34d9"
+    },
+    {
+      "title": "Physics Lab Report",
+      "description": "Quantum Mechanics experiment",
+      "status": "completed",
+      "priority": "low",
+      "dueDate": "2026-02-28",
+      "userId": "89b9",
+      "createdAt": "Feb 01, 2026, 11:41",
+      "category": "physics",
+      "id": "6g45"
+    },
+    {
+      "title": "Physics Lab Report",
+      "description": "Quantum Mechanics experiment",
+      "status": "completed",
+      "priority": "medium",
+      "dueDate": "2026-02-08",
+      "userId": "9D3m-ZK",
+      "createdAt": "Feb 01, 2026, 11:41",
+      "category": "physics",
+      "id": "6b11"
+    },
+    {
+      "title": "Physics Lab Report",
+      "description": "Quantum Mechanics experiment",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-02-08",
+      "userId": "9D3m-ZK",
+      "createdAt": "Feb 01, 2026, 11:41",
+      "category": "physics",
+      "id": "61e1"
+    },
+    {
+      "title": "Physics Lab Report",
+      "description": "Quantum Mechanics experiment",
+      "status": "completed",
+      "priority": "medium",
+      "dueDate": "2026-02-08",
+      "userId": "0zj6TMt",
+      "createdAt": "Feb 01, 2026, 11:41",
+      "category": "physics",
+      "id": "6be5"
+    },
+    {
+      "id": "7d77",
+      "title": "PD",
+      "category": "mathematics",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-02-12",
+      "userId": "89b9"
+    },
+    {
+      "id": "dcb7",
+      "title": "Ingles",
+      "category": "literature",
+      "priority": "medium",
+      "status": "in progress",
+      "dueDate": "2026-02-12",
+      "userId": "89b9"
+    }
+  ]
+}

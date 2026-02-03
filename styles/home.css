@@ -1,0 +1,5 @@
+@import "./../styles/task-manager.css";
+
+main {
+  background-color: rgba(189, 199, 224, 0.567);
+}
